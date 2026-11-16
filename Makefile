@@ -12,4 +12,5 @@ push: build
 	podman push ${IMAGE}
 
 test: build
+	podman run --rm ${IMAGE} codecovcli --version
 	podman run --rm ${IMAGE} flake8 /usr/local/bin/netcat
