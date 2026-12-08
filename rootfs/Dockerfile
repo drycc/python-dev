@@ -5,7 +5,7 @@ ARG PYTHON_VERSION="3.15"
 ARG CODECOV_VERSION="11.3.2"
 
 COPY . /
-ENV PIP_DISABLE_ROOT_WARNING 1
+ENV PIP_DISABLE_ROOT_WARNING=1
 RUN install-packages libssl-dev gcc g++; \
   install-stack python $PYTHON_VERSION; \
   . init-stack; \
